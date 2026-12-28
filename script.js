@@ -12,7 +12,7 @@ async function GetLocation() {
        let lat = position.coords.latitude;
        let lon = position.coords.longitude;
       
-       const URL = `http://api.openweathermap.org/geo/1.0/reverse?lat=${lat}&lon=${lon}&limit=1&appid=${apiKey}`;
+       const URL = `https://api.openweathermap.org/geo/1.0/reverse?lat=${lat}&lon=${lon}&limit=1&appid=${apiKey}`;
        const response = await fetch(URL);
        const data = await response.json();
        console.log(data[0].name);
